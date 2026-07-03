@@ -1,0 +1,166 @@
+﻿/* BASIC TYPE SELECTORS -- */
+
+*{
+	margin:0;
+	padding:0;
+	box-sizing:border-box;
+}
+
+html{
+	scroll-behavior:smooth;
+}
+
+body{
+	font-family:system-ui, -apple-system, BlinkMacSystemFont, arial, sans-serif;
+	color:#222;
+}
+
+a:link{
+	color:#0000ff;
+}
+
+a:visited{
+	color: #0000ff;
+}
+
+a:hover{
+	color:#51a2ff;
+}
+
+a:active{
+	color:f5f5f4;
+}
+
+h1,
+h2,
+h3{
+	color:#1c398e;
+}
+
+h1{
+	text-align:center;
+	font-size:2rem;
+	padding-bottom:4rem;
+}
+
+h2{
+	font-size:1.5rem;
+	padding-bottom:0.5rem;
+}
+
+h3{
+	font-size:1.3rem;
+}
+
+
+
+/* -- END OF BASIC TYPE SELECTORS */
+
+/* PRIMARY BOX SETTINGS -- */
+
+#head-box{
+	display:block;
+	position:fixed;
+	width:100%;
+	height:50px;
+	border-bottom:1px solid #d6d3d1;
+	box-shadow:0 4px 10px rgba(0, 0, 0, 0.15);
+	background:#e7e5e4;
+}
+
+.main-box{
+	display:block;
+	max-width:900px;
+	padding: 5rem 0 1rem 0rem;
+  line-height:2.2rem;
+	font-size:1.2rem;
+	margin:auto;
+}
+
+/* -- END OF PRIMARY BOX SETTINGS */
+
+/* SECONDARY BOX SETTINGS -- */
+
+.lead-box,
+.tag-box,
+.exp-box{
+	display:block;
+	padding:1.5rem;
+}
+
+.lead-box{
+	font-weight:bold;
+	margin-bottom:4rem;
+	background:#1c398e;
+	color:#fff;
+}
+
+.tag-box{
+  margin-bottom:0;
+  background:#1c398e;
+  border:solid 1px 1c398e;
+}
+
+.exp-box{
+  background:#eaecee;
+  border:solid 1px #1c398e;
+  padding:1.5rem;
+  margin:0 0 5rem 0;
+}
+/* -- END OF SECONDARY BOX SETTINGS */
+
+
+
+/* -- TERTIARY BOX SETTINGS */
+/* -- END OF TERTIARY BOX SETTINGS */
+
+
+
+/* -- CONTENT CLASS SELECTORS */
+.normal-text,
+.lead-text,
+.exp-text{
+	padding-bottom:3rem;
+}
+
+.normal-text-0,
+.lead-text-0,
+.exp-text-0{
+	padding-bottom:0rem;
+}
+
+.bold,
+.bold-indent{
+	font-weight:bold;
+}
+
+.bold-indent{
+	margin-left:2em;
+}
+
+.code-text,
+.code-text-thin{
+	font-family:system-ui;
+	font-size:1.5rem;
+	padding:0;
+}
+.code-text{
+  color:#fff;
+	font-weight:bold;
+}
+
+.code-text-thin{
+  color:#a6a09b;
+}
+
+.empha-yellow{
+	color:#fff085;
+	font-weight:bold;
+}
+
+.temp-list{
+	list-style:none;
+	margin-left:2rem;
+	margin-bottom:0rem;
+}
+/* -- END OF CONTENT CLASS SELECTORS */

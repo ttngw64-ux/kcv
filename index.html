@@ -1,0 +1,289 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Learn HTML</title>
+<link rel="stylesheet" href="css/common.css">
+</head>
+
+
+
+<body>
+<div id="head-box"></div>
+
+
+
+<div class="main-box">
+
+
+
+<!-- SECTION 0, LEAD -->
+<section>
+<h1>Chapter 1: How are Web Pages Made?</h1>
+
+<div class="lead-box">
+
+<p class="lead-text-0">
+<span class="empha-yellow"><!-- Empha-yellow -->
+This blog guides you about the basic structure of HTML, editing procedures and file management methods one step at a time.
+<!-- End of Empha-yellow -->
+</p>
+<p class="lead-text">
+<span class="empha-yellow">
+This page is Chapter 1, the momentous first post.
+</span>
+</p>
+
+
+<p class="lead-text-0">
+You likely browse your favorite websites or blogs all the time. Aren't you curious how those web pages are created?
+</p>
+<p class="lead-text">
+If you could experience an actual web development right here, right now, would you do it?
+</p>
+<p class="lead-text-0">
+Don't think difficult. I'll help you deepen your understanding of the web to build your skills.
+</p>
+<p class="lead-text-0">
+You don't need to get the latest high-performance PC or any dedicated web creation apps at all. Even a PC over ten years ago is perfectly capable.
+</p>
+<p class="lead-text-0">
+Also your operating system doesn't matter, Windows, Mac, Ubuntu, Linux Mint, etc.
+</p>
+</div>
+</section>
+<!-- END OF SECTION1 0, LEAD -->
+
+
+
+<!-- SECTION 1 -->
+<section>
+<h2>Web Pages Can be Created with a Text Editor</h2>
+<p class="normal-text-0">
+<span class="bold">HTML (Hyper Text Markup Language) </span>is a markup language to create web pages.
+</p>
+<p class="normal-text-0">
+When you hear the term "markup language," you might think it sounds difficult.
+</p>
+<p class="normal-text-0">
+<span class="bold">HTML is simply a text file that can be edited with the standard text editors included in Windows, Mac, Ubuntu or Linux Mint.</span>
+</p>
+<p class="normal-text-0">
+Some people consider HTML is a type of programming. However, HTML is called "coding," not programming.
+</p>
+<p class="normal-text-0">
+While program processes specific instructions, HTML is code for displaying content in a web browser, not have processing capabilities like a program.
+</p>
+<p class="normal-text">
+However, there are several ways to embed some programs into HTML, or to process on a web server side and output it as HTML.
+</p>
+</section>
+<!-- END OF SECTION 1 -->
+
+<!-- SECTION 2 -->
+<section>
+<h2>Preparation and Settings</h2>
+<p class="normal-text">
+The following preparation and setting are necessary to create a website.
+</p>
+
+<!-- Secondary S2, Explanation -->
+<div class="exp-box">
+<h3>Create a Dedicated Folder</h3>
+<p class="normal-text-0">
+<span class="bold">Create a new folder and name it "web"</span> in the "Documents" folder or on a specific drive.
+</p>
+<p class="normal-text-0">
+For web creation, hierarchical organization using folders (directories) is one of the most important issues.
+</p>
+<p class="normal-text">
+Do not save any related files such as HTML or images outside the "web" folder. Especially, saving files to the desktop is never recommended.
+</p>
+
+<h3>Enable File Extensions</h3>
+<p class="normal-text-0">
+In Windows and Mac, file extensions are hidden by default. So you need to enable display them. Follow the links below for the settings.
+</p>
+
+<p class="normal-text-0">
+Skip this instruction if you've already file extension display enabled, or if you're a user of Ubuntu or Linux Mint.
+</p>
+
+<ul class="temp-list">
+<li>
+<a href="https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/common-file-name-extensions-in-windows" target="_blank">How to enable file extensions on Windows 10/11 -- Microsoft Support</a>
+</li>
+<li>
+<a href="https://support.apple.com/guide/mac-help/show-or-hide-filename-extensions-on-mac-mchlp2304/mac" target="_blank">How to enable file extensions on Mac -- Mac User Guide</a>
+</li>
+</ul>
+
+</div>
+<!-- Secondary S2, Explanation -->
+
+
+
+<h2>What is a File Extension?</h2>
+<p class="normal-text-0">
+A file extension is a string of characters beginning with a dot (.) to identify a file type. Windows and Mac automatically assign a file extension when saving a file.
+</p>
+<p class="normal-text-0">
+For example, you have an Excel file named "Report" would appear as "Report.xlsx", or for a Word file, it would appear as "Report.docx" when the file extension setting is enable to display.
+</p>
+<p class="normal-text-0">
+<span class="bold">File extensions are required for web creation, and they should be visible to specify the file types clearly.</span>
+<p class="normal-text">
+Now, are you ready? Let's get started.
+</p>
+</section>
+<!-- END OF SECTION 2 -->
+
+
+
+<!-- SECTION 3 -->
+<section>
+<h2>The First Step of HTML</h2>
+<p class="normal-text">
+Copy the following strings. Then, open a text editor and paste them.
+</p>
+
+<div class="tag-box">
+<pre><code class="code-text">&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;/html&gt</code></pre>
+</div>
+
+
+<!-- Secondary S3-1, Explanation -->
+<div class="exp-box">
+<h3>&lt;!DOCTYPE html&gt;</h3>
+<p class="exp-text">
+This string is called <span class="bold">"Document Type Declaration"</span> to state to a web browser, "This document is written in HTML". &lt;!DOCTYPE html&gt; can also be written in lowercase as &lt;!doctype html&gt;<br>
+<span class="bold">&lt;!DOCTYPE html&gt; must be placed at the very beginning of an HTML document.<br>
+No character is allowed to be placed at its left side or its line above (See the image below).</span><br>
+</p>
+
+
+<div style="display:flex; max-width:60%; margin:0 auto 3rem;">
+<img src="img/001-incorrect-example.svg" alt="Incorrect HTML structure showing abc text placed outside and mixed with the &lt;!DOCTYPE html&gt; and &lt;html&gt; tags, labeled "Cause of ERROR!">
+</div>
+
+<h3>&lt;html&gt;&lt;/html&gt;</h3>
+<p class="exp-text-0">
+&lt;html&gt;&lt;/html&gt; is just like a framework of an HTML. <span class="bold">&lt;html&gt; is called an "opening tag" and &lt;/html&gt; is a "closing tag". HTML tags basically work with an opening tag and a closing tag</span> however, some tags do not have its closing tag.<br>
+The range between &lt;html&gt; and &lt;/html&gt;, will be placed various information including meta information and content.<br>
+<span class="bold">&lt;html&gt; must be placed directly below &lt;!DOCTYPE html&gt, and the closing tag &lt;/html&gt; must be placed at the very end line of the document.<br>
+No character is allowed to be placed at the right side or below the line of &lt;/html&gt; (See the image above).</span>
+</p>
+</div>
+
+<!-- End of Secondary S3-1, Explanation -->
+
+
+
+<h3>&lt;head&gt;&lt;/head&gt; -- Meta Information Range</h3>
+<p class="normal-text">
+Insert &lt;head&gt;&lt;/head&gt; between &lt;html&gt; and &lt;/html&gt; as the diagram below.
+</p>
+
+<div class="tag-box">
+<pre><code class="code-text-thin">&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+<span class="empha-yellow">&lt;head&gt;
+&lt;/head&gt;</span>
+&lt;/html&gt;</code></pre>
+</div>
+
+<!-- Secondary S3-3, Explanation -->
+<div class="exp-box">
+<p class="exp-text-0">
+The range between &lt;head&gt; and &lt;/head&gt; will contain <span class="bold">some meta information which are not displayed on the browser screen,</span> such as character encoding, page title, mobile-friendly setting, etc.
+</p>
+<p class="exp-text-0">
+<span class="bold">&lt;head&gt; and &lt;/head&gt must be placed directly below &lt;html&gt;.</span>
+</p>
+</div>
+<!-- End of Secondary S3-3, Explanation -->
+
+
+
+<h3>&lt;body&gt;&lt;/body&gt; -- Web Content Range</h3>
+<p class="normal-text">
+Insert &lt;body&gt;&lt;/body&gt; between &lt;/head&gt; and &lt;/html&gt; as the diagram below.
+</p>
+
+<div class="tag-box">
+<pre><code class="code-text-thin">&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+<span class="empha-yellow">&lt;body&gt;
+&lt;/body&gt;</span>
+&lt;/head&gt;
+&lt;/html&gt;</code></pre>
+</div>
+
+<div class="exp-box">
+<p class="exp-text-0">
+The range between &lt;body&gt; and &lt;/body&gt; will contain <span class="bold">web content to display on a web brower, text, images, videos, etc.</span>
+</p>
+</div>
+
+</section>
+
+<!-- END OF SECTION 3 -->
+
+
+
+<!-- SECTION 4 -->
+<section>
+<h2>Save the File</h2>
+<p class="normal-text">
+Let's save the file. Follow the instructions below.<br>
+<span class="bold">Name the file "index.html".</span> <span class="bold">Do not forget to replace the ".txt" (text file extension) with ".html".</span><br>
+For Ubuntu or Linux Mint user, simply type "index.html".<br>
+Open the "web" folder to check if it has been saved as "index.html".<br>
+If the file name is "index (no extension)", "indexhtml (or indexhtml.txt, missing dot)" or "index.txt.html (double extensions)", correct it "index.html".
+</p>
+
+<h3>Why index.html?</h3>
+<p class="normal-text">
+<span class="bold">The file "index.html" is a homepage (top-level page) of a website.</span><br>
+Almost web servers in the world are initially set to "index.html" as a homepage.<br>
+For example, when you're opening "https://www.example.com/", the web server of  "example.com" will first seek "index.html" for the response to your request to display.<br>
+<span class="bold">Just remember "index.html" as one of the rules of web development.</span>
+</p>
+
+<h3>Two Ways to Open HTML File</h3>
+<p class="normal-text">
+HTML file is typically configured to open in a web browser on any operating system. Try double-clicking the "index.html" file you've just saved. It will be opened in your default web browser. At this point, it will be a blank page.<br>
+<span class="bold">When you open an HTML file as a text file again, first launch your text editor, then drag and drop "index.html" into it, or select it via "File" menu of your text editor to open.</span>
+</p>
+</section>
+<!-- END OF SECTION 4 -->
+
+
+
+<!-- SECTION 5 -->
+<section>
+<div class="lead-box">
+<p class="lead-text">
+The tags you've created so far are absolutely essential for constructing an HTML document.<br>
+NEVER MISS even one tag, and NEVER CHANGE the order of the tag placement.
+</span>
+</p>
+
+<p class="lead-text-0">
+<span class="bold">In the Part 2, you'll cover file backup, language settings, adding a page title, entering text content and a file validation with a web browser.<br>
+You'll use the files created this time. <span class="bold">Please keep both the files and folders safe.</span>
+</p>
+</div>
+</section>
+</div>
+<!-- END OF SECTION 5, PAGE END -->
+
+
+<script src="js/translate-pveventer"></script>
+</body>
+</html>
